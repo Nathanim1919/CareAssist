@@ -5,10 +5,10 @@
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "dev": "vite --port=3001",
-    "build": "vite build",
+    "dev": "node init && vite --port=3001",
+    "build": "node init && vite build",
     "serve": "vite preview",
-    "start": "vite"
+    "start": "node init && vite"
   },
   "devDependencies": {
     "@types/react": "^18.3.3",
